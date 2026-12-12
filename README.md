@@ -2,11 +2,6 @@
 
 A production-oriented REST API built with **FastAPI**, **SQLite**, **JWT authentication**, and **Argon2 password hashing**.
 
-## 🚀 Live Demo
-
-- **Live API:** https://fastapi-demo-production.up.railway.app
-- **Swagger UI:** https://fastapi-demo-production.up.railway.app/docs
-
 ## Features
 
 - RESTful User CRUD
